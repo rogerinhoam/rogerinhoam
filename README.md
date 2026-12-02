@@ -62,11 +62,11 @@ Pacotes modulares desenvolvidos em JavaScript/Node.js com foco em validação de
 ## 📫 Contato
 
 <p>
-  <a href="https://www.linkedin.com/in/rogerio-mendonca-06813641a/">
+  <a href="https://www.linkedin.com/in/rogerio-mendonca-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
-- **LinkedIn:** [linkedin.com/in/rogerio-mendonca-06813641a](https://www.linkedin.com/in/rogerio-mendonca-06813641a/)
+- **LinkedIn:** [linkedin.com/in/rogerio-mendonca-dev](https://www.linkedin.com/in/rogerio-mendonca-dev/)
 - **GitHub:** [@rogerinhoam](https://github.com/rogerinhoam)
 - Aberto a oportunidades de desenvolvimento web, automação de processos e projetos full-stack JavaScript/Node.js.
